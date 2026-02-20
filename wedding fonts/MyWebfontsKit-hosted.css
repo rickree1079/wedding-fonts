@@ -1,0 +1,12 @@
+/**
+ * MyFonts Webfont Build ID 3867246
+ * Webfont: Peristiwa Script by Attract Studio
+ */
+@font-face {
+  font-family: "PeristiwaScript";
+  src: url("https://wedding-fonts.pages.dev/font.woff2") format("woff2"),
+       url("https://wedding-fonts.pages.dev/font.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
